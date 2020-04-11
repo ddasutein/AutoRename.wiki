@@ -17,5 +17,5 @@ Example: `Debug.Settings("all")`
 
 Command | Parameter | Description
 :--|:--|:--
-Settings | all <br/> general <br/> twitter <br/> lineblog | Returns all settings <br/> Returns extension general settings <br/> Returns Twitter settings <br/> Returns LINE BLOG settings
+Settings | `all` <br/> `general` <br/> `twitter` <br/> `lineblog` | Returns all settings <br/> Returns extension general settings <br/> Returns Twitter settings <br/> Returns LINE BLOG settings
 GetPlatformInfo | -None- | Get current platform information. This returns the following: <br/> **`arch`** The machine's processor architecture. <br/> **`nacl_arch`** The native client architecture. <br/> **`os`** Operating System
