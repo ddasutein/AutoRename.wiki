@@ -9,6 +9,8 @@ This is where you can change settings for the entire extension
 Setting | Type | Description
 :--|:--|:--
 Show Download Folder Automatically | Checkbox | Every image you download will automatically open your default download folder. Default value is `unchecked`
+Enable "Save As" dialog window | Checkbox | Enabling this would allow you to choose any folder to save your image. If this is disabled, images will automatically save in your Downloads folder. Do not forget to turn off **Ask where to save each file before downloading on your browser** for this to work properly. Default value is `checked`
+Enable notification when extension is updated | Checkbox | When the extension is updated, you will get a toast notification. Two buttons will appear. "What's new?" to link you to the Releases page on this repository and "OK" to dismiss the toast message. Default value is `checked`
 
 ## Twitter
 
@@ -21,7 +23,6 @@ Include Tweet ID | Checkbox | Include the Tweet ID in the file name. Default val
 Include Date (Based on System Date) | Checkbox | If you want to include a date stamp on the file. Please note that this will be based on your computer's date and not the date from the tweet. Default value is `unchecked`
 Date Format | Dropdown | Select the type of date format: `numerical`, `long`, or `short`. To enable this, make sure that the Include Date checkbox is checked
 String generator length | Dropdown | Choose the range of generating a random string character. The minimum value is `4` and the maximum is `16`. This option cannot be disabled as it is required to keep each file unique
-File extension type | Dropdown | Choose between `JPG` or `PNG`. Default value is `JPG`
 
 ## LINE BLOG
 
