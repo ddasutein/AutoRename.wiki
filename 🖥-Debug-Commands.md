@@ -1,5 +1,3 @@
-# NOTE: THIS IS NOT IN THE CURRENT VERSION YET
-
 The AutoRename Extension has a debugger built in for those who are interested on how it works.
 
 To Enable, make sure to enable `Developer Mode` on your Google Chrome or Microsoft Edge browser. Once that is enabled, click on `Inspect views` and then click on `Background page`. 
