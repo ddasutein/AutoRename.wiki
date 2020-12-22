@@ -21,6 +21,7 @@ Setting | Type | Description
 Include mention symbol @ | Checkbox | Include the @ or mention symbol before the username. Example `@twitteruser123`. Default value is `checked`
 Include Tweet ID | Checkbox | Include the Tweet ID in the file name. Default value is `checked`
 Include Date (Based on System Date) | Checkbox | If you want to include a date stamp on the file. Please note that this will be based on your computer's date and not the date from the tweet. Default value is `unchecked`
+Force image format as JPG | Checkbox | Forces JFIF image format to JPG. This does not override PNG images. **Coming soon!**
 Date Format | Dropdown | Select the type of date format: `numerical`, `long`, or `short`. To enable this, make sure that the Include Date checkbox is checked
 String generator length | Dropdown | Choose the range of generating a random string character. The minimum value is `4` and the maximum is `16`. This option cannot be disabled as it is required to keep each file unique
 
@@ -35,3 +36,14 @@ Include blog title | Checkbox | Include the blog name in the file name. Default 
 Include Date (Based on System Date) | Checkbox | If you want to include a date stamp on the file. Please note that this will be based on your computer's date and not the date from the blog. Default value is `unchecked`
 Date Format | Dropdown | Select the type of date format: `numerical`, `long`, or `short`. To enable this, make sure that the Include Date checkbox is checked
 String generator length | Dropdown | Choose the range of generating a random string character. The minimum value is `4` and the maximum is `16`. This option cannot be disabled as it is required to keep each file unique
+
+## Reddit
+
+This is where you can change settings for Reddit (coming soon)
+
+Setting | Type | Description
+:--|:--|:--
+Include Website Title [Reddit] | Checkbox | Soon
+Include post title | Checkbox | Soon
+Date Format | Dropdown | Soon
+String generator length | Dropdown | Soon
