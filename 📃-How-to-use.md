@@ -1,21 +1,35 @@
-AutoRename will only work on websites that support it. You can check the list of support websites [here](https://github.com/ddasutein/AutoRename/wiki/%F0%9F%8C%90-Supported-websites).
+# How to Use?
+
+AutoRename utilizes the browser's right click context menu to operate. Depending on the website you browse, some websites may have one option and some many have multiple options. You can check the list of support websites [here](https://github.com/ddasutein/AutoRename/wiki/%F0%9F%8C%90-Supported-websites).
 
 ## Twitter
 
-On Twitter, **you must click on the tweet to use the extension**. Otherwise, an alert dialog will appear when this happens.
+1. Find a tweet with an image that you want to download and save
 
-**Saving an image**
+2. You can click on the tweet (full view) or you can hover over the tweet on your timeline or the user's profile timeline
 
-When you have the tweet in view, right click on the image or images (if more than one) and find AutoRename in the context menu. There should be an option called `Save image as (AutoRename)`. Depending on your settings, the extension will automatically rename the file for you. 
+There will be two options:
 
-**View Original Image**
+**Save image as (AutoRename)**: Clicking this will download and save the image in the highest quality available. Depending on your preferences, the filename will appear in this format by default: `[TWITTER] - [USERNAME] - [TWEET ID] - [RANDOM STRING]`
 
-Twitter made a design change recently on how images are served to the user. I've explained this in-depth on [Issue 1](https://github.com/ddasutein/AutoRename/issues/1). Using this option will allow you view the image in the original size, however, you won't be able to utilize the AutoRename capabilities. 
+**View Original Image**: Clicking this will open the image in the highest quality available. Twitter automatically scales their images and using this option will give you the original resolution. Note, AutoRename's functionality does not apply here.
 
 ## LINE BLOG
 
-For the extension to work on LINE BLOG, you must click on the blog itself if you are viewing the user's profile. Once you are in the blog post itself, right click on the image then find AutoRename in the context menu. There should be one option called `Save Image as (AutoRename)`. Depending on your settings, the extension will automatically rename the file for you.
+Find a blog that you want to download and save. It is important that you click on the blog title, otherwise the extension will not be able to download and save the images.
 
-## List of Settings
+You can determine this by checking your browser's URL
 
-[See this post for an in-depth description of the extension settings](https://github.com/ddasutein/AutoRename/wiki/%E2%9A%99-Settings)
+![image](https://user-images.githubusercontent.com/24803220/126900587-ab0dcd0a-98e4-411f-b2e3-fe8f4c8cd459.png)
+
+Only option is available:
+
+**Save image as (AutoRename)**: Clicking this will download and save the image in the highest quality available. Depending on your preferences, the filename will appear in this format by default: `[LINE BLOG] - [USERNAME] - [BLOG ID] - [BLOG TITLE] - [RANDOM STRING]`
+
+## Reddit
+
+*Coming soon!*
+
+## Settings
+
+[Settings can be found here](https://github.com/ddasutein/AutoRename/wiki/%E2%9A%99-Settings)
