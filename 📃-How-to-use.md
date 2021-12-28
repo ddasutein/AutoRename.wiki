@@ -28,7 +28,26 @@ Only option is available:
 
 ## Reddit
 
-*Coming soon!*
+The extension can work on both the classic and modern Reddit design. However, there are differences in functionality.
+
+**Classic/Old Reddit Design**
+
+You **cannot** save the image from the subreddit list view or the thumbnail of the post. Doing this will prompt an error when you try to save it.
+
+<img src="https://user-images.githubusercontent.com/24803220/147538118-48170790-43bc-43f8-bdc5-89663cf19cd9.gif" width=50% height=50%>
+
+_"Saving images directly from the subreddit is not supported on old Reddit. Click on the post and save the image again"_
+
+As the error message implies, you must click on the post then right click and Save image as (AutoRename)
+
+**Modern Reddit Design**
+
+You can save the image through the subreddit list view or right clicking the thumbnail **ONLY** if you are using **CARD** view. If you are using **CLASSIC** or **COMPACT** then you must click on the post itself then save the image. 
+
+Only option is available:
+
+**Save image as (AutoRename)**: Clicking this will download and save the image in the highest quality available. Depending on your preferences, the filename will appear in this format by default: `[Reddit] - [Subreddit Name] - [Post ID] - [Post Title] - [Date] - [Random String]`
+
 
 ## Settings
 
