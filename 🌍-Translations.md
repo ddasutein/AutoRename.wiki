@@ -12,7 +12,7 @@ French | ✔ | Dec. 27, 2021 | Azii672  | Partially translated. Reddit strings r
 Spanish | ✔ | Dec. 27, 2021 | Azii672  | Partially translated. Reddit strings require update. You may submit a Pull Request to update these strings. Follow instructions below
 Chinese | ❌ | TBD | - | Looking for translator
 Korean | ❌ | TBD | - | Looking for translator
-Filipino | ❌ | TBD | - | Planned
+Filipino | ❌ | Jan. 2, 2022 | ddasutein | Translated. Under QA. Will be merged into master once done
 
 
 ## Instructions
