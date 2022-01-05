@@ -49,3 +49,6 @@ Include Subreddit Post ID | Checkbox | Include the subreddit post id
 Date Format | Dropdown | Select the type of date format: `numerical`, `long`, or `short`. To enable this, make sure that the Include Date checkbox is checked
 String generator length | Dropdown | Choose the range of generating a random string character. The minimum value is `4` and the maximum is `16`. This option cannot be disabled as it is required to keep each file unique
 
+## Advanced Settings
+
+Coming soon
