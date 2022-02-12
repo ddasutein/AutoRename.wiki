@@ -4,8 +4,6 @@ The extension has different options for different websites. With each update tha
 
 ## General
 
-This is where you can change settings for the entire extension
-
 Setting | Type | Description
 :--|:--|:--
 Show Download Folder Automatically | Checkbox | Every image you download will automatically open your default download folder. Default value is `unchecked`
@@ -14,41 +12,51 @@ Enable notification when extension is updated | Checkbox | When the extension is
 
 ## Twitter
 
-This is where you can change settings for Twitter
-
 Setting | Type | Description
 :--|:--|:--
 Include Website Title [Twitter] | Checkbox | Include the website title "Twitter" in the file name. Default value is `unchecked`
 Include mention symbol @ | Checkbox | Include the @ or mention symbol before the username. Example `@twitteruser123`. Default value is `checked`
 Include Tweet ID | Checkbox | Include the Tweet ID in the file name. Default value is `checked`
 Include Date (Based on System Date) | Checkbox | If you want to include a date stamp on the file. Please note that this will be based on your computer's date and not the date from the tweet. Default value is `unchecked`
-Force image format as JPG | Checkbox | Forces JFIF image format to JPG. This does not override PNG images. **Coming soon!**
-Date Format | Dropdown | Select the type of date format: `numerical`, `long`, or `short`. To enable this, make sure that the Include Date checkbox is checked
-String generator length | Dropdown | Choose the range of generating a random string character. The minimum value is `4` and the maximum is `16`. This option cannot be disabled as it is required to keep each file unique
+Prefer Locale Format | Checkbox | When `Include Date (Based on System Date)` is checked, the extension will load your country's preferred date format. By default, the value is `checked`. If you want to use a custom format, you must uncheck this box
+Date Format | Select | Choose from a pre-defined format or use `custom` which allows you to customize the date format yourself
+Custom Date/Time Format | Text | Here you can set your own format. Kindly refer to the table below on what is accepted in this field. The Date Format field must be set to `custom` for the changes to reflect in the file name
+Prefix | Text | If you want to add a prefix in the file name, you can include it here. Note, to trigger this, you must select the other context menu option called **Save As (AutoRename) with Prefix**
+
 
 ## LINE BLOG
-
-This is where you can change settings for LINE BLOG
 
 Setting | Type | Description
 :--|:--|:--
 Include website title [LINE BLOG] | Checkbox | Include the website title "LINE BLOG" in the file name. Default value is `unchecked`
 Include blog title | Checkbox | Include the blog name in the file name. Default value is `unchecked`
 Include Date (Based on System Date) | Checkbox | If you want to include a date stamp on the file. Please note that this will be based on your computer's date and not the date from the blog. Default value is `unchecked`
-Date Format | Dropdown | Select the type of date format: `numerical`, `long`, or `short`. To enable this, make sure that the Include Date checkbox is checked
-String generator length | Dropdown | Choose the range of generating a random string character. The minimum value is `4` and the maximum is `16`. This option cannot be disabled as it is required to keep each file unique
+Date Format | Select | Choose from a pre-defined format or use `custom` which allows you to customize the date format yourself
+Custom Date/Time Format | Text | Here you can set your own format. Kindly refer to the table below on what is accepted in this field. The Date Format field must be set to `custom` for the changes to reflect in the file name
+Prefix | Text | If you want to add a prefix in the file name, you can include it here. Note, to trigger this, you must select the other context menu option called **Save As (AutoRename) with Prefix**
+
 
 ## Reddit
 
-This is where you can change settings for Reddit (coming soon)
 
 Setting | Type | Description
 :--|:--|:--
 Include Website Title [Reddit] | Checkbox | Include the website title "Reddit" in the file name. Default value is `unchecked`
 Include Subreddit Post ID | Checkbox | Include the subreddit post id
-Date Format | Dropdown | Select the type of date format: `numerical`, `long`, or `short`. To enable this, make sure that the Include Date checkbox is checked
-String generator length | Dropdown | Choose the range of generating a random string character. The minimum value is `4` and the maximum is `16`. This option cannot be disabled as it is required to keep each file unique
+Date Format | Select | Choose from a pre-defined format or use `custom` which allows you to customize the date format yourself
+Custom Date/Time Format | Text | Here you can set your own format. Kindly refer to the table below on what is accepted in this field. The Date Format field must be set to `custom` for the changes to reflect in the file name
+Prefix | Text | If you want to add a prefix in the file name, you can include it here. Note, to trigger this, you must select the other context menu option called **Save As (AutoRename) with Prefix**
 
-## Advanced Settings
 
-Coming soon
+## Date and Time Format Configuration
+
+This section are the list of available formats that you can enter in the Custom Date/Time Format text field.
+
+For example if you enter this in the text field: mm_dd_yyyy will be shown as `06-01-2021`
+
+Name | Keyword | Output
+:--|:--|:--
+Month | M <br/> Mo <br/> MM <br/> MMM <br/> MMMM| 1,2,3... <br/> 1st, 2nd, 3rd <br/> 01, 02, 03 </br><br/> Jan, Feb, Mar <br/> January, February, March
+Quarter | Q <br/> Qo | 1,2,3,4 <br/> 1st, 2nd, 3rd, 4th
+
+
