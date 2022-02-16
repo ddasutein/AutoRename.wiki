@@ -52,11 +52,80 @@ Prefix | Text | If you want to add a prefix in the file name, you can include it
 
 This section are the list of available formats that you can enter in the Custom Date/Time Format text field.
 
-For example if you enter this in the text field: mm_dd_yyyy will be shown as `06-01-2021`
+For example if you enter this in the text field: mm_dd_yyyy will be shown as `06_01_2021`
 
-Name | Keyword | Output
+### Year, month, and day tokens
+
+Keyword | Example | Description
 :--|:--|:--
-Month | M <br/> Mo <br/> MM <br/> MMM <br/> MMMM| 1,2,3... <br/> 1st, 2nd, 3rd <br/> 01, 02, 03 </br><br/> Jan, Feb, Mar <br/> January, February, March
-Quarter | Q <br/> Qo | 1,2,3,4 <br/> 1st, 2nd, 3rd, 4th
+`YYYY` | 2022 | 4 or 2 digit year
+`YY` | 22 | 2 digit year
+`Y` | -25 | Year with any number of digits and sign
+`Q` | 1..4 | Quarter of year. Sets month to first month in quarter. For example, if the month is February then it would be Q1 or 1
+`M MM` | 1..12 | Month number
+`MMM MMMM` | Jan..December | Month name
+`D DD` | 1..31 | Day of month
+`Do` | 1st..31st | Day of month with ordinal
+`DDD DDDD` | 1..365 | Day of year
+`X` | 1410715640.579 | Unix timestamp
+`x` | 1410715640579 | Unix ms timestamp
 
+### Week year, week, and weekday tokens
 
+Keyword | Example | Description
+:--|:--|:--
+`gggg` | 2022 | Locale 4 digit week year
+`gg` | 22 | Locale 2 digit week year
+`w ww` | 1..53 | Locale week of year
+`e` | 0..6 | Locale day of week
+`ddd dddd` | Mon...Sunday | Day name in locale 
+`MMM MMMM` | Jan..December | Month name
+`GGGG` | 2022 | ISO 4 digit week year
+`GG` | 2022 | ISO 2 digit week year
+`DDD DDDD` | 1..365 | Day of year
+`W WW` | 1..53 | ISO week of year
+`E` | 1..7 | ISO day of week
+
+### Locale aware formats
+
+Note: When `Prefer Locale Format` is checked, it uses the `L` format
+
+Keyword | Example | Description
+:--|:--|:--
+`L` | 02/16/2022 | Date (in local format)
+`LL` | February 16, 2022 | Month name, day of month, year
+`LLL` | February 16, 2022 12:00 PM | Month name, day of month, year, time
+`LLLL` | Wednesday February 16, 2022 12:00 PM | Day of week, month name, day of month, year, time
+`LT` | 8:30 PM | Time (without seconds)
+`LTS` | 8:30:00 PM | Time (without seconds)
+
+### Hour, minute, second, millisecond, and offset tokens
+
+Keyword | Example | Description
+:--|:--|:--
+`H HH` | 0..23 | Hours (24 hour time)
+`h hh` | 1..12 | Hours (12 hour time used with a A.)
+`k kk` | 1..24 | Hours (24 hour time from 1 to 24)
+`a A` | am pm | Post or ante meridiem (Note the one character a p are also considered valid)
+`m mm` | 0..59 | Minutes
+`s ss` | 0..59 | Seconds
+`S SS SSS ... SSSSSSSSS` | 0..999999999 | Fractional seconds
+`Z ZZ` | +12:00 | Offset from UTC as `+-HH:mm`, `+-HHmm`, or `Z`
+
+### Era Year related tokens
+
+Keyword | Example | Description
+:--|:--|:--
+`y .. yyyy` | 5 +5 -500 | Years
+`yo` | 5th 1st | Ordinal Years
+`N` | AD | Abbr Era name
+`NN` | AD | Abbr Era name
+`NNN` | AD | Abbr Era name
+`NNNN` | Anno Domini | Full Era name
+`NNNNN` | AD | NNNNN
+
+## Illegal File Names
+
+In the Prefix and Custom Date/Time Format fields, these characters are not allowed on most operating systems. An error prompt will appear when this is detected
+
+`<>:"/\|?*`
