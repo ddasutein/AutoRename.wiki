@@ -34,7 +34,7 @@ The extension can work on both the classic and modern Reddit design. However, th
 
 You **cannot** save the image from the subreddit list view or the thumbnail of the post. Doing this will prompt an error when you try to save it.
 
-<img src="https://user-images.githubusercontent.com/24803220/147538118-48170790-43bc-43f8-bdc5-89663cf19cd9.gif" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/24803220/147538118-48170790-43bc-43f8-bdc5-89663cf19cd9.gif" width=70% height=70%>
 
 _"Saving images directly from the subreddit is not supported on old Reddit. Click on the post and save the image again"_
 
