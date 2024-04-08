@@ -11,7 +11,7 @@ Enable "Save As" dialog window | Checkbox | Enabling this would allow you to cho
 Enable notification when extension is updated | Checkbox | When the extension is updated, you will get a toast notification. Two buttons will appear. "What's new?" to link you to the Releases page on this repository and "OK" to dismiss the toast message. Default value is `checked`
 Store Images to AutoRename Folder | Checkbox | In your Downloads folder, a folder will be created named "AutoRename". If enabled, all images will be stored in this folder instead of your Downloads folder. 
 
-## Twitter
+## X (formerly Twitter)
 
 Setting | Type | Description
 :--|:--|:--
@@ -36,6 +36,9 @@ Date Format | Select | Choose from a pre-defined format or use `custom` which al
 Custom Date/Time Format | Text | Here you can set your own format. Kindly refer to the table below on what is accepted in this field. The Date Format field must be set to `custom` for the changes to reflect in the file name
 Prefix | Text | If you want to add a prefix in the file name, you can include it here. Note, to trigger this, you must select the other context menu option called **Save As (AutoRename) with Prefix**
 
+## Threads
+
+Coming soon
 
 ## Date and Time Format Configuration
 
