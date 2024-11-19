@@ -6,13 +6,13 @@ Thank you for your interest on helping me translate the extension for people aro
 
 Language | Supported | Last Updated | Translator | Notes
 :--|:--|:--|:--|:--
-English | ✔ | Dec. 27, 2021 | ddasutein | -
-Japanese | ✔ | Dec. 27, 2021 | ddasutein | Partially translated. Reddit strings require update. You may submit a Pull Request to update these strings. Follow instructions below
-French | ✔ | Dec. 27, 2021 | Azii672  | Partially translated. Reddit strings require update. You may submit a Pull Request to update these strings. Follow instructions below
-Spanish | ✔ | Dec. 27, 2021 | Azii672  | Partially translated. Reddit strings require update. You may submit a Pull Request to update these strings. Follow instructions below
+English | ✔ | Nov. 17, 2024 | ddasutein | -
+Japanese | ✔ | Nov. 17, 2024  | ddasutein | -
+French | ✔ | Nov. 17, 2024 | Azii672  | Partially translated. Requires update. You may submit a Pull Request to update these strings. Follow instructions below
+Spanish | ✔ | Nov. 17, 2024  | Azii672  | Partially translated. Reddit strings require update. You may submit a Pull Request to update these strings. Follow instructions below
 Chinese | ❌ | TBD | - | Looking for translator
 Korean | ❌ | TBD | - | Looking for translator
-Filipino | ✔ | Jan. 8, 2022 | ddasutein | -
+Filipino | ✔ | Nov. 17, 2024  | ddasutein | Partially translated. Requires update. You may submit a Pull Request to update these strings. Follow instructions below
 
 
 ## Instructions
