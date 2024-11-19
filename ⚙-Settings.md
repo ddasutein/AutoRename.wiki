@@ -6,10 +6,14 @@ The extension has different options for different websites. With each update tha
 
 Setting | Type | Description
 :--|:--|:--
+Theme | Select | Choose between Auto, Light or Dark Mode for the settings page
 Show Download Folder Automatically | Checkbox | Every image you download will automatically open your default download folder. Default value is `unchecked`
 Enable "Save As" dialog window | Checkbox | Enabling this would allow you to choose any folder to save your image. If this is disabled, images will automatically save in your Downloads folder. Do not forget to turn off **Ask where to save each file before downloading on your browser** for this to work properly. Default value is `checked`
 Enable notification when extension is updated | Checkbox | When the extension is updated, you will get a toast notification. Two buttons will appear. "What's new?" to link you to the Releases page on this repository and "OK" to dismiss the toast message. Default value is `checked`
 Store Images to AutoRename Folder | Checkbox | In your Downloads folder, a folder will be created named "AutoRename". If enabled, all images will be stored in this folder instead of your Downloads folder. 
+Prefer Locale Format | Checkbox | Use your country's preferred date format. If you want to use a custom format, you must uncheck this box
+Date Format | Select | Choose from a pre-defined format or use `custom` which allows you to customize the date format yourself
+Custom Date/Time Format | Text | Here you can set your own format. Kindly refer to the table below on what is accepted in this field. The Date Format field must be set to `custom` for the changes to reflect in the file name
 
 ## X (formerly Twitter)
 
@@ -19,10 +23,8 @@ Include Website Title [Twitter] | Checkbox | Include the website title "Twitter"
 Include mention symbol @ | Checkbox | Include the @ or mention symbol before the username. Example `@twitteruser123`. Default value is `checked`
 Include Tweet ID | Checkbox | Include the Tweet ID in the file name. Default value is `checked`
 Include Date (Based on System Date) | Checkbox | If you want to include a date stamp on the file. Please note that this will be based on your computer's date and not the date from the tweet. Default value is `unchecked`
-Prefer Locale Format | Checkbox | When `Include Date (Based on System Date)` is checked, the extension will load your country's preferred date format. By default, the value is `checked`. If you want to use a custom format, you must uncheck this box
-Date Format | Select | Choose from a pre-defined format or use `custom` which allows you to customize the date format yourself
-Custom Date/Time Format | Text | Here you can set your own format. Kindly refer to the table below on what is accepted in this field. The Date Format field must be set to `custom` for the changes to reflect in the file name
 Prefix | Text | If you want to add a prefix in the file name, you can include it here. Note, to trigger this, you must select the other context menu option called **Save As (AutoRename) with Prefix**
+String generator length | Select | Specify the length of the random string generator. If set to `0`, the extension will add a `img-XX` prefix in the file name. `XX` refers to the image count. X uses a number between 1-4. 
 Save image to folder based on username | Checkbox | Images downloaded from Twitter/X will be saved into a folder by username. Note, you must enable Store Images to AutoRename Folder for this function
 [Beta] Download as JPEG only | Checkbox | Forces all images to be saved as JPEG, regardless if format is PNG or WebP 
 
@@ -32,11 +34,20 @@ Setting | Type | Description
 :--|:--|:--
 Include Website Title [Reddit] | Checkbox | Include the website title "Reddit" in the file name. Default value is `unchecked`
 Include Subreddit Post ID | Checkbox | Include the subreddit post id
-Date Format | Select | Choose from a pre-defined format or use `custom` which allows you to customize the date format yourself
-Custom Date/Time Format | Text | Here you can set your own format. Kindly refer to the table below on what is accepted in this field. The Date Format field must be set to `custom` for the changes to reflect in the file name
+Include Date (Based on System Date) | Checkbox | Specify if you want to include the date in your file name. This must be configured in General settings
+String generator length | Select | Specify the length of the random string generator.
 Prefix | Text | If you want to add a prefix in the file name, you can include it here. Note, to trigger this, you must select the other context menu option called **Save As (AutoRename) with Prefix**
 
 ## Threads
+
+Setting | Type | Description
+:--|:--|:--
+Include Website Title [Reddit] | Checkbox | Include the website title "Reddit" in the file name. Default value is `unchecked`
+Include Date (Based on System Date) | Checkbox | Specify if you want to include the date in your file name. This must be configured in General settings
+String generator length | Select | Specify the length of the random string generator.
+Prefix | Text | If you want to add a prefix in the file name, you can include it here. Note, to trigger this, you must select the other context menu option called **Save As (AutoRename) with Prefix**
+
+## Bluesky
 
 Coming soon
 
