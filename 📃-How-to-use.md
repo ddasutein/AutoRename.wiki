@@ -2,29 +2,42 @@
 
 AutoRename utilizes the browser's right click context menu to operate. Depending on the website you browse, some websites may have one option and some many have multiple options. You can check the list of support websites [here](https://github.com/ddasutein/AutoRename/wiki/%F0%9F%8C%90-Supported-websites).
 
-## Twitter
+### Context Menu Items
 
-1. Find a tweet with an image that you want to download and save
+Item | Description
+:--|:--
+Save image as (AutoRename) | This will initiate the core functionality of the extension to save the image
+Save image as (AutoRename) with Prefix | This will save the image with a prefix that you specified in settings.
+Add to Download Queue | If you want to download multiple images at once, you can use this option. This will compile them into a ZIP file. Note, not all websites support this option
+View Original Image | This option is exclusive for X (formerly Twitter). Clicking this will open the image in it's original size
 
-2. You can click on the tweet (full view) or you can hover over the tweet on your timeline or the user's profile timeline
+For more details on how to customize the file name, please see this [page](https://github.com/ddasutein/AutoRename/wiki/%E2%9A%99-Settings)
 
-There will be two options:
+## X
 
-**Save image as (AutoRename)**: Clicking this will download and save the image in the highest quality available. Depending on your preferences, the filename will appear in this format by default: `[TWITTER] - [USERNAME] - [TWEET ID] - [RANDOM STRING]`
+**1. Find a tweet with an image that you want to download and save**
 
-**View Original Image**: Clicking this will open the image in the highest quality available. Twitter automatically scales their images and using this option will give you the original resolution. Note, AutoRename's functionality does not apply here.
+![image](https://github.com/user-attachments/assets/be5504e5-23d0-4a65-bda9-aa746f00c6fd)
 
-## LINE BLOG
+**2. Right click on the image**
 
-Find a blog that you want to download and save. It is important that you click on the blog title, otherwise the extension will not be able to download and save the images.
+![image](https://github.com/user-attachments/assets/3a174a64-5946-4b5a-aec4-6ce5253a3dc3)
 
-You can determine this by checking your browser's URL
+## Threads
 
-![image](https://user-images.githubusercontent.com/24803220/126900587-ab0dcd0a-98e4-411f-b2e3-fe8f4c8cd459.png)
+To download images from Threads using this extension
 
-Only option is available:
+**1. Find a post containing an image then click on it**
 
-**Save image as (AutoRename)**: Clicking this will download and save the image in the highest quality available. Depending on your preferences, the filename will appear in this format by default: `[LINE BLOG] - [USERNAME] - [BLOG ID] - [BLOG TITLE] - [RANDOM STRING]`
+![image](https://github.com/user-attachments/assets/38f0ff4d-4533-48e4-9f5f-80840c6c28e4)
+
+**2. Once you click the post, make sure the browser URL has these following values**
+
+![image](https://github.com/user-attachments/assets/b6f3c048-7f34-41ad-a4b9-eec1f30c2e48)
+
+**3. Click on the image then right click on it. The AutoRename context menu should appear**
+
+![image](https://github.com/user-attachments/assets/3db2c86d-833a-4832-9642-8b1d523965ae)
 
 ## Reddit
 
@@ -48,7 +61,3 @@ Only option is available:
 
 **Save image as (AutoRename)**: Clicking this will download and save the image in the highest quality available. Depending on your preferences, the filename will appear in this format by default: `[Reddit] - [Subreddit Name] - [Post ID] - [Post Title] - [Date] - [Random String]`
 
-
-## Settings
-
-[Settings can be found here](https://github.com/ddasutein/AutoRename/wiki/%E2%9A%99-Settings)
