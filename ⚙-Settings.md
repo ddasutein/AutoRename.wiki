@@ -22,11 +22,12 @@ Setting | Type | Description
 Include Website Title [Twitter] | Checkbox | Include the website title "Twitter" in the file name. Default value is `unchecked`
 Include mention symbol @ | Checkbox | Include the @ or mention symbol before the username. Example `@twitteruser123`. Default value is `checked`
 Include Tweet ID | Checkbox | Include the Tweet ID in the file name. Default value is `checked`
-Include Date (Based on System Date) | Checkbox | If you want to include a date stamp on the file. Please note that this will be based on your computer's date and not the date from the tweet. Default value is `unchecked`
+Include Date | Checkbox | If you want to include a date stamp on the file. Please note that this will be based on your computer's date and not the date from the tweet. Default value is `unchecked`
+Set Timestamp Preference | Select | Choose what timestamp you want to use for the image. <br/>`Use local time based on your device's settings` will use the date and time on your computer. This is the default setting. <br/><br/>`Use the original time the tweet was posted` will get the tweet's original timestamp
 Prefix | Text | If you want to add a prefix in the file name, you can include it here. Note, to trigger this, you must select the other context menu option called **Save As (AutoRename) with Prefix**
-String generator length | Select | Specify the length of the random string generator. If set to `0`, the extension will add a `img-XX` prefix in the file name. `XX` refers to the image count. X uses a number between 1-4. 
+String generator length | Select | Specify the length of the random string generator. If set to `0`, the extension will add a `img-XX` prefix in the file name. `XX` refers to the image count. X uses a number between 1-4. When viewing articles on X, the `img` prefix will not be included if this value is set to 0.
 Save image to folder based on username | Checkbox | Images downloaded from Twitter/X will be saved into a folder by username. Note, you must enable Store Images to AutoRename Folder for this function
-[Beta] Download as JPEG only | Checkbox | Forces all images to be saved as JPEG, regardless if format is PNG or WebP 
+Download as JPEG only | Checkbox | Retrieve the image as JPEG only. Note, if the image is served as a PNG, it will retain the image format. 
 
 ## Reddit
 
@@ -49,7 +50,14 @@ Prefix | Text | If you want to add a prefix in the file name, you can include it
 
 ## Bluesky
 
-Coming soon
+Setting | Type | Description
+:--|:--|:--
+Include Website Title [Bluesky] | Checkbox | Include the website title "Bluesky" in the file name. Default value is `unchecked`
+Include Date (Based on System Date) | Checkbox | Specify if you want to include the date in your file name. This must be configured in General settings
+String generator length | Select | Specify the length of the random string generator.
+Save image to folder based on username | Checkbox | Images downloaded from Bluesky will be saved into a folder by username. Note, you must enable Store Images to AutoRename Folder for this function
+Prefix | Text | If you want to add a prefix in the file name, you can include it here. Note, to trigger this, you must select the other context menu option called **Save As (AutoRename) with Prefix**
+
 
 ## Date and Time Format Configuration
 
@@ -91,7 +99,7 @@ Keyword | Example | Description
 
 ### Locale aware formats
 
-Note: When `Prefer Locale Format` is checked, it uses the `L` format
+Note: When `Prefer Locale Format` is checked, it uses the `LLL` format
 
 Keyword | Example | Description
 :--|:--|:--
