@@ -61,3 +61,18 @@ Only option is available:
 
 **Save image as (AutoRename)**: Clicking this will download and save the image in the highest quality available. Depending on your preferences, the filename will appear in this format by default: `[Reddit] - [Subreddit Name] - [Post ID] - [Post Title] - [Date] - [Random String]`
 
+## Bluesky
+
+1. Find a post wherein you want to download images from. Note, the extension does not work when browsing through the feed or someone's profile.
+
+![image](https://github.com/user-attachments/assets/fb5055be-9b1c-4ba4-b715-537c4bc0483c)
+
+2. Click on the post and the URL should show have `post` 
+
+![image](https://github.com/user-attachments/assets/1683ea57-6e77-491c-b5ff-90e41dcffdba)
+
+3. AutoRename should appear in the context menu to save the image
+
+![image](https://github.com/user-attachments/assets/a0659de8-021d-4443-b19f-fd210109ea51)
+
+
