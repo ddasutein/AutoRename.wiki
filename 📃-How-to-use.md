@@ -9,7 +9,7 @@ Item | Description
 Save image as (AutoRename) | This will initiate the core functionality of the extension to save the image
 Save image as (AutoRename) with Prefix | This will save the image with a prefix that you specified in settings.
 Add to Download Queue | If you want to download multiple images at once, you can use this option. This will compile them into a ZIP file. Note, not all websites support this option
-View Original Image | This option is exclusive for X (formerly Twitter). Clicking this will open the image in it's original size
+View Original Image | This option is exclusive for X (formerly Twitter) and Bluesky. Clicking this will open the image in it's original size
 
 For more details on how to customize the file name, please see this [page](https://github.com/ddasutein/AutoRename/wiki/%E2%9A%99-Settings)
 
