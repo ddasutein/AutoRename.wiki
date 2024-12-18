@@ -1,8 +1,6 @@
-# How to Use?
-
 AutoRename utilizes the browser's right click context menu to operate. Depending on the website you browse, some websites may have one option and some many have multiple options. You can check the list of support websites [here](https://github.com/ddasutein/AutoRename/wiki/%F0%9F%8C%90-Supported-websites).
 
-### Context Menu Items
+## Context Menu Items
 
 Item | Description
 :--|:--
