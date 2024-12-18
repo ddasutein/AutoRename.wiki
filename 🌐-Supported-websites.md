@@ -1,6 +1,6 @@
 Website | Supported | Notes
 :--|:--|:--
-Twitter | ✅ | Shipped with initial release of extension (v1.0.0)
+X | ✅ | Shipped with initial release of extension (v1.0.0)
 Instagram | ❌ | Not priority. PR are welcome
 Facebook | ❌ | Not priority. PR are welcome
 Reddit | ✅ | Added in version 2.2.0
