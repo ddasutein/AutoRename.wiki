@@ -1,5 +1,3 @@
-## Settings
-
 The extension has different options for different websites. With each update that is released, new options are added. Please do visit this page from time to time as things can change.
 
 ## General
