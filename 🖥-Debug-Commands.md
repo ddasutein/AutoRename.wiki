@@ -1,1 +1,0 @@
-Under construction. As of version 4.1.0, all debug commands have been removed/changed. I'll rewrite this once the new solution has been implemented!
