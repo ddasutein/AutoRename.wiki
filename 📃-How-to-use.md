@@ -73,4 +73,10 @@ Only option is available:
 
 ![image](https://github.com/user-attachments/assets/a0659de8-021d-4443-b19f-fd210109ea51)
 
+## Download Queue
 
+Here you can choose what images to download or remove. 
+
+![image](https://github.com/user-attachments/assets/a1eff2f8-8fb8-4707-8529-d8928e5d12c0)
+
+If you click the **Download **button, this will compile all your images into one ZIP file
